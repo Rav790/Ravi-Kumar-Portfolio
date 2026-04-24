@@ -1,0 +1,12 @@
+{
+  "name": "Ravi Kumar Portfolio",
+  "short_name": "Ravi Portfolio",
+  "description": "Portfolio of Ravi Kumar, Full Stack Developer.",
+  "id": "https://ravi-kumar.tech/",
+  "scope": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c1016",
+  "theme_color": "#0c1016",
+  "icons": []
+}
